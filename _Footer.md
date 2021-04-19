@@ -12,3 +12,7 @@
 ### We will learn Microcontrollers
 ### We will learn Arduino Code
 ### And Finally we will do some projects.
+
+# Who are we?
+### We are all students. Specially most of us are from Khwaja Yunus Ali University.
+### We love computing and experience real life solutions.
