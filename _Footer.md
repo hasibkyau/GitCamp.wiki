@@ -14,5 +14,6 @@
 ### And Finally we will do some projects.
 
 # Who are we?
+![mechLab](https://github.com/GitHopperX/GitCamp/blob/main/wiki_photos/file%201280x960_001599.jpg)
 ### We are all students. Specially most of us are from Khwaja Yunus Ali University.
 ### We love computing and experience real life solutions.
