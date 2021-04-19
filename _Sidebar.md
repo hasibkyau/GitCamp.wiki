@@ -1,1 +1,1 @@
-[why GitCamp?](https://github.com/GitHopperX/GitCamp/wiki/Why-GitCamp-%3F)
+[Why Git Camp?](https://github.com/GitHopperX/GitCamp/wiki#this-camp-is-open-for-all-students-who-are-interested-with-real-life-project)
