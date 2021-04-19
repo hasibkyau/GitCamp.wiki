@@ -1,1 +1,4 @@
-## Code is everywhere. Whatever you want to do you will need to do code.
+## This camp is open for all students who are interested with real life project.
+## This place will give you the industrial environment for working.
+## You can learn from others in a good way.
+## This can be your home office.
