@@ -6,7 +6,7 @@
 ### This can be your home office.
 
 # What will we do?
-![confused](https://github.com/GitHopperX/GitCamp/blob/main/wiki_photos/depositphotos_4790547-stock-photo-senior-woman-using-computer.jpg)
+![fast snail](https://github.com/GitHopperX/GitCamp/blob/main/wiki_photos/file%201280x960_001601.jpg)
 ### We will make different team according to their skill.
 ### We will learn computer languages.
 ### We will learn Microcontrollers
